@@ -140,11 +140,11 @@ if __name__ == '__main__':
     parser.add_argument('--alpha', type=float, default=2.0,
                         help='erasure strength; higher erases more')
     parser.add_argument('--lamb', type=float, default=None,
-                        help='optional UCE-style regularizer; overrides --alpha when given')
+                        help='optional regularizer; overrides --alpha when given')
     parser.add_argument('--repeats', type=int, default=32,
-                        help='times the edit is applied; 32 matches the original SD1.4 code')
+                        help='times the edit is applied')
     parser.add_argument('--tokens', type=str, choices=['tail', 'full'], default='tail',
-                        help='tail matches the original SD1.4 code; full uses all 77 tokens')
+                        help=' full uses all 77 tokens')
     parser.add_argument('--expand_prompts', type=str, choices=['true', 'false'], default='false')
     parser.add_argument('--save_dir', type=str, default='cure_models')
     parser.add_argument('--exp_name', type=str, default='cure_sdxl_test')
