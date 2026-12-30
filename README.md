@@ -7,7 +7,6 @@ Shristi Das Biswas · Arani Roy · Kaushik Roy
 [![arXiv](https://img.shields.io/badge/arXiv-2505.12677-b31b1b.svg)](https://arxiv.org/abs/2505.12677)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://sites.google.com/view/cure-unlearning/home)
 [![NeurIPS](https://img.shields.io/badge/NeurIPS-2025%20Spotlight-purple)](https://neurips.cc/)
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Diffusers-yellow)](https://github.com/huggingface/diffusers)
 
 ## 🔔 News
 
